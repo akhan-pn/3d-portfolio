@@ -46,13 +46,13 @@ const Navbar = () => {
           AK
         </a>
         <a
-          href="https://www.linkedin.com/in/mohammed-ayman-khan-370319263/"
+          href="https://www.linkedin.com/in/ayman-khan-370319263"
           className="navbar-connect"
           data-cursor="disable"
           target="_blank"
           rel="noreferrer"
         >
-          linkedin.com/in/mohammed-ayman-khan
+          linkedin.com/in/ayman-khan-370319263
         </a>
         <ul>
           <li>

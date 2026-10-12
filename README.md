@@ -4,7 +4,7 @@ This repository contains the source code for a personal 3D portfolio built with 
 
 Live site: [https://aymankhan.vercel.app](https://aymankhan.vercel.app)
 
-Built by [Ayman Khan](https://github.com/akhan-pn) · [LinkedIn](https://www.linkedin.com/in/mohammed-ayman-khan-370319263/)
+Built by [Ayman Khan](https://github.com/akhan-pn) · [LinkedIn](https://www.linkedin.com/in/ayman-khan-370319263)
 
 ![Portfolio Preview](public/images/preview1.png)
 

@@ -21,22 +21,18 @@ const Contact = () => {
             </p>
             <p>
               <a
-                href="https://www.linkedin.com/in/mohammed-ayman-khan-370319263/"
+                href="https://www.linkedin.com/in/ayman-khan-370319263"
                 target="_blank"
                 rel="noreferrer"
                 data-cursor="disable"
               >
-                LinkedIn — mohammed-ayman-khan
+                LinkedIn — ayman-khan-370319263
               </a>
             </p>
             <h4>Education</h4>
             <p>
-              B.Tech Computer Science, Ellenki College of Engineering and
-              Technology, Hyderabad — 2023–Present
-            </p>
-            <p>
-              Diploma in Computer Science, Ellenki College of Engineering and
-              Technology, Hyderabad — 2020–2023
+              Diploma in Electronics and Communication Engineering — Ellenki
+              College, Hyderabad — 2020–2023
             </p>
           </div>
           <div className="contact-box">
@@ -51,7 +47,7 @@ const Contact = () => {
               GitHub <MdArrowOutward />
             </a>
             <a
-              href="https://www.linkedin.com/in/mohammed-ayman-khan-370319263/"
+              href="https://www.linkedin.com/in/ayman-khan-370319263"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
